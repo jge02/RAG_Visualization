@@ -1,0 +1,26 @@
+# RAG 可视化工具 - 后端依赖
+# 使用方式：激活虚拟环境后执行  pip install -r requirements.txt
+
+# ---- Web 框架 ----
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+python-multipart>=0.0.9
+
+# ---- 配置与校验 ----
+pydantic>=2.7,<3.0
+pydantic-settings>=2.2,<3.0
+python-dotenv>=1.0
+
+# ---- LLM（OpenAI 兼容客户端：嵌入 + Chat Completions）----
+openai>=1.40,<2.0
+
+# ---- 向量数据库（磁盘持久化）----
+chromadb>=0.5,<1.0
+
+# ---- PDF 文本提取 ----
+pypdf>=4.0,<6.0
+
+# ---- 测试 / 开发依赖 ----
+pytest>=8.0
+httpx>=0.27
+reportlab>=4.0
